@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+supabase
+requests
+xmltodict
+python-dotenv
+pdfplumber
+pandas
+lxml
